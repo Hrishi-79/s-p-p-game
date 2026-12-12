@@ -1,0 +1,74 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1>stone pepar scissor</h1>
+    </nav>
+    <div class="container">
+        <ul>
+            <li><img src="img/stone.jpg" class="stone"></li>
+            <li><img src="img/paper.jpg" class="paper"></li>
+            <li><img src="img/scissor.jpg" class="scissor"></li>
+        </ul>
+        <div class="count">
+        
+                <span>0</span> <span>0</span>
+            
+        </div>
+
+    </div>
+    <footer class="winner">
+        <h2> chose you option </h2>
+    </footer>
+</body>
+<script src="index.js"></script>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>Rock Paper Scissors</h1>
+  </nav>
+
+  <main class="container">
+    <ul class="choices">
+      <li><img src="img/stone.jpg" alt="Stone" class="choice" data-choice="stone" /></li>
+      <li><img src="img/paper.jpg" alt="Paper" class="choice" data-choice="paper" /></li>
+      <li><img src="img/scissor.jpg" alt="Scissor" class="choice" data-choice="scissor" /></li>
+    </ul>
+
+    <div class="scoreboard">
+      <div>Player: <span id="player-score">0</span></div>
+      <div>Computer: <span id="computer-score">0</span></div>
+    </div>
+
+    <div class="result">
+      <h2 id="result-text">Make your move!</h2>
+    </div>
+
+    <button id="reset-btn">Reset Game</button>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Rock Paper Scissors Game</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
